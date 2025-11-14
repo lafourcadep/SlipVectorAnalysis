@@ -4,6 +4,13 @@
 ## Description
   
 Computes the velocity gradient tensor per atom from neighbors velocities and positions.
+  
+See the following publication for details:
+
+  > J. A. Zimmerman, C. L. Kelchner, P. A. Klein, J. C. Hamilton, and S. M. Foiles
+  > *Surface Step Effects on Nanoindentation*
+  > Physical Review Letters (2001), Volume *87*, Pages 165507
+  > [https://doi.org/10.1103/PhysRevLett.87.165507](https://doi.org/10.1103/PhysRevLett.87.165507)
     
 ## Parameters 
 
@@ -11,7 +18,7 @@ Computes the velocity gradient tensor per atom from neighbors velocities and pos
 |---------------------------------|-------------------|------------------------------------------------------------------|---------------|
 | **Cutoff radius**               | `cutoff`          | Cutoff radius for fetching neighbors positions                   | `4.0`         |
 |---------------------------------|-------------------|------------------------------------------------------------------|---------------|
-| **Normalization**               | `normalize        | Apply normalization by number of "slipped" neighbors             | False         |
+| **Crystal structure**           | `structure`       | Crystal structure for nearest neighbors finder (BCC or FCC )     | `FCC`         |
 
 
 ## GUI Screenshot

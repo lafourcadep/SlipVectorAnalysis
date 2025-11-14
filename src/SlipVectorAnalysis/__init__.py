@@ -5,7 +5,7 @@ import numpy as np
 
 class SlipVectorAnalysis(ModifierInterface):
 
-    structure = Map({"BCC": 8, "FCC": 12}, label="Crystal Structure")
+    structure = Map({"FCC": 12, "BCC": 8}, label="Crystal Structure")
 #    normalize = Bool(False, label="Apply normalization by number of slipped vectors.")
 
     def modify(self, data: DataCollection, frame: int, **kwargs):
